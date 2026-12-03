@@ -1,5 +1,5 @@
 //NISARG PATEL
-//IT-194
+//IT-104
 #include <stdio.h>
 int main()
 {
