@@ -1,4 +1,5 @@
-//AUTHOR : MANTRA PANCHOLI
+//NISARG PATEL
+//IT-104
 //EXPERIMENT 5
 //PROGRAM 1
 //this is program to find SUM and AVERAGE of N elements
