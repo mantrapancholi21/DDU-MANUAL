@@ -1,3 +1,5 @@
+//NISARG PATEL
+//IT-104
 //EXPERIMENT 3
 //PROGRAM 4
 //W.A.P WHICH PREPARE CALCULATOR WITH SWITCH STATEMENT
@@ -17,8 +19,7 @@ int main()
     printf("\n\nSelect the Arithmetic operation you want to perform:");
     printf("\n1. \"+\" for ADDITION\n2. \"-\" for SUBTRACTION\n3. \"*\" for MULTIPICATION\n4.\"/\" for DIVISION");
     printf("\n\nEnter operator :");
-    //WRITTEN \n AS WE PRESS ENTER AFTER VALUE 2 SCANF ENTER=\n STAYS IN INPUT BOX 
-    //SO \n IN THIS SCANF WILL TAKE ENTER AS INPUT FOR \n AND OUR OPERATOR WILL BE SCANED PROPERLY 
+    
     scanf("\n%c",&f);
     switch(f)
     {
@@ -35,7 +36,7 @@ int main()
             if(b==0)
                 printf("Cannot be divided by 0");
             else
-            printf("Division of %d and %d is : %d/%d=%.2f",a,b,a,b,(float)a/b);//TAKEN FLOAT BECAUSE DIVISION CAN BE IN DECIMAL
+            printf("Division of %d and %d is : %d/%d=%.2f",a,b,a,b,(float)a/b);
             break;
         default://DEFAULT CASE IF OTHER THAN +,-,*,/ IS INPUT
             printf("----------Invalid input----------");
