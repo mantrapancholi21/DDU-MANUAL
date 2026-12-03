@@ -1,3 +1,5 @@
+//NISARG PATEL
+//IT-104
 //Experiment-4
 //Program-5
 //... Given number is Prime or not...
